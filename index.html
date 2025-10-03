@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Standup Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Standup Tracker 🚀</h1>
+        </header>
+        
+        <main>
+            <form id="standup-form">
+                <h2>Add Your Update</h2>
+                
+                <label for="team-member">Team Member:</label>
+                <select id="team-member" required>
+                    <option value="Alice">Alice</option>
+                    <option value="Bob">Bob</option>
+                    <option value="Charlie">Charlie</option>
+                    <option value="Dana">Dana</option>
+                </select>
+
+                <label for="yesterday">What did you do yesterday?</label>
+                <textarea id="yesterday" rows="3" required></textarea>
+
+                <label for="today">What will you do today?</label>
+                <textarea id="today" rows="3" required></textarea>
+
+                <label for="blockers">Any blockers?</label>
+                <textarea id="blockers" rows="2" required></textarea>
+
+                <button type="submit">Submit Update</button>
+            </form>
+
+            <section class="entries-section">
+                <h2>Today's Updates</h2>
+                <div id="standup-entries">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
